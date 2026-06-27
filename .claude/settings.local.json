@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "PowerShell($userPath = [System.Environment]::GetEnvironmentVariable\\('Path', 'User'\\); if \\($userPath -match '\\\\.bun'\\) { \"FOUND in user PATH: $\\($userPath -split ';' | Where-Object { $_ -match '\\\\.bun' }\\)\" } else { \"NOT in user PATH\" })",
+      "Bash(claude --version)",
+      "Bash(bun --version)",
+      "Bash(claude mcp *)",
+      "Bash(mkdir -p \"C:/Users/unani/.claude/plugins/cache/claude-plugins-official/telegram/0.0.1/\")",
+      "Bash(cp -r \"C:/Users/unani/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/telegram/.\" \"C:/Users/unani/.claude/plugins/cache/claude-plugins-official/telegram/0.0.1/\")",
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__fill",
+      "mcp__chrome-devtools__press_key",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__click",
+      "Read(//c/Users/unani/.claude/**)",
+      "Read(//c/Users/unani/.claude/plugins/**)"
+    ]
+  }
+}
